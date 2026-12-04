@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/incomplete/classify-activation.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/incomplete/classify-activation.sh. Profile digest: 104fb05e0da3. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Why did this run's activation fail: the repository's setup, or GitHub for a moment?
 #

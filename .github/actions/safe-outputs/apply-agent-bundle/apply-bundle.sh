@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/safe-outputs/apply-agent-bundle/apply-bundle.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/safe-outputs/apply-agent-bundle/apply-bundle.sh. Profile digest: 104fb05e0da3. Update with `software-factory update --force`; consumer edits may be overwritten.
 set -euo pipefail
 
 BUNDLE_FILE=$1
