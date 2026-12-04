@@ -1,5 +1,5 @@
 ---
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/workflows/shared/loop-defaults.md. Profile digest: d3233f5ba68d. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/workflows/shared/loop-defaults.md. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
 description: Shared network and safe-output defaults for catalog agent workflows.
 
 network:

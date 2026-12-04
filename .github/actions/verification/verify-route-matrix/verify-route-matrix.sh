@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/verification/verify-route-matrix/verify-route-matrix.sh. Profile digest: d3233f5ba68d. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/verification/verify-route-matrix/verify-route-matrix.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
 # Exercise the router's real classifier. This sources classify-route.sh rather than
 # restating it, so a change to the route table cannot pass here by being copied twice.
 #

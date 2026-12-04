@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/validate-created-pull-request/validate-created-pull-request.sh. Profile digest: d3233f5ba68d. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/validate-created-pull-request/validate-created-pull-request.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The pull request the framework says it made, checked against what it should be (FR-061).
 #

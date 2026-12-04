@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/refine/hand-split-children/hand-split-children.sh. Profile digest: d3233f5ba68d. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/refine/hand-split-children/hand-split-children.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Hand the children of a split to implement, as the App.
 #

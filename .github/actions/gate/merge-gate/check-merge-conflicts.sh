@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/check-merge-conflicts.sh. Profile digest: d3233f5ba68d. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/check-merge-conflicts.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Does this pull request conflict with its base? (FR-108)
 #

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/record-outcome/list-reasons.sh. Profile digest: d3233f5ba68d. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/record-outcome/list-reasons.sh. Profile digest: c841de1a3041. Update with `software-factory update --force`; consumer edits may be overwritten.
 # Every outcome reason written anywhere in the installed actions and workflows, one per line,
 # sorted and unique. The route matrix and the package's own test both read this list and check it
 # against REASONS in record-outcome.sh, so the two checks cannot drift apart again (feature 007
